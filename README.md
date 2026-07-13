@@ -183,7 +183,7 @@ Contains project configuration including:
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/real_estate_scraper.git
+git clone https://github.com/adityasasikumar422-ui/project_aditya.s_datahut
 ```
 
 Navigate to the project:
