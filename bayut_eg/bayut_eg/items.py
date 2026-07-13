@@ -1,0 +1,22 @@
+import scrapy
+
+class PropertyItem(scrapy.Item):
+    url = scrapy.Field()
+    reference_number = scrapy.Field()
+    id = scrapy.Field()
+    broker_display_name = scrapy.Field()
+    title = scrapy.Field()
+    property_type = scrapy.Field()
+    description = scrapy.Field()
+    location = scrapy.Field()
+    price = scrapy.Field()
+    currency = scrapy.Field()
+    bedrooms = scrapy.Field()
+    bathrooms = scrapy.Field()
+    furnished = scrapy.Field()
+    amenities = scrapy.Field()
+    details = scrapy.Field()
+    agent_name = scrapy.Field()
+    property_image_urls = scrapy.Field()
+    completion_status = scrapy.Field()
+    ownership = scrapy.Field()
